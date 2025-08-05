@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stem Cell Therapy - Células Madre IV</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1588776814546-bc898ffbd237?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background-color: #00B4D8;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00B4D8;
+    }
+
+    .services, .benefits, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #f6f6f6;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .faq {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    details {
+      margin-bottom: 15px;
+    }
+
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 32px; }
+      header p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Terapia IV con Células Madre</h1>
+    <p>Revoluciona tu salud desde el interior</p>
+    <a href="#contacto" class="btn">Agendar Consulta</a>
+  </header>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Células Madre IV</h3>
+        <p>Aplicación intravenosa segura y no invasiva con células mesenquimales.</p>
+      </div>
+      <div class="card">
+        <h3>Vitaminoterapia</h3>
+        <p>Suplementación directa al torrente sanguíneo para revitalizar tu cuerpo.</p>
+      </div>
+      <div class="card">
+        <h3>Ozonoterapia</h3>
+        <p>Terapia natural para oxigenar tejidos y reducir la inflamación.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Beneficios</h2>
+    <div class="benefits">
+      <div class="card">✅ Reducción de inflamación</div>
+      <div class="card">✅ Regeneración celular</div>
+      <div class="card">✅ Fortalecimiento inmunológico</div>
+      <div class="card">✅ Mejora en articulaciones</div>
+      <div class="card">✅ Aumento de energía</div>
+      <div class="card">✅ Mayor bienestar general</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Testimonios</h2>
+    <div class="testimonials">
+      <div class="card">
+        <p>“Mi dolor crónico desapareció en semanas. Increíble experiencia.”</p>
+        <strong>- María G.</strong>
+      </div>
+      <div class="card">
+        <p>“Después del tratamiento, volví a entrenar sin molestias.”</p>
+        <strong>- Carlos M.</strong>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Preguntas Frecuentes</h2>
+    <div class="faq">
+      <details>
+        <summary>¿Es segura la terapia con células madre?</summary>
+        <p>Sí. Utilizamos células madre mesenquimales con calidad certificada, aplicadas por profesionales.</p>
+      </details>
+      <details>
+        <summary>¿Cuántas sesiones necesito?</summary>
+        <p>Depende del objetivo terapéutico. Se recomienda evaluación inicial.</p>
+      </details>
+      <details>
+        <summary>¿Tiene efectos secundarios?</summary>
+        <p>En general no, aunque puede haber reacciones leves como fatiga temporal.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Agenda tu Consulta</h2>
+    <form>
+      <input type="text" placeholder="Nombre completo" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <input type="tel" placeholder="Teléfono" />
+      <textarea rows="4" placeholder="Mensaje o consulta..."></textarea>
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Stem Cell Therapy. Todos los derechos reservados.</p>
+    <p>Contacto: info@stemcelltherapy.com | WhatsApp: +52 123 456 7890</p>
+  </footer>
+
+</body>
+</html>
